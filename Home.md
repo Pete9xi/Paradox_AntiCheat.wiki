@@ -10,6 +10,8 @@ Paradox anticheat is a utility to fight against malicious hackers on Bedrock Edi
 
 To become a staff member or op, run the command ```/function op``` and if you want to run it for someone else, use ```/execute {playernane} ~~~ function op```
 
+For additional help getting Paradox setup head over to <a href="https://github.com/Pete9xi/Paradox_AntiCheat/wiki/Getting-Started">Getting-Started</a> 
+
 # <img src="https://i.imgur.com/5W2YXCD.png" border="0" width="150">
 When applying the pack to your world make sure the addon is at the top of the behavior pack list and GameTest Framework is enabled. This is to ensure all checks and systems work properly. The versioning system for Paradox goes as follows. The first number denotes the pack version. This will rarely change unless there has been major changes to the code. The second number denotes the major revision of the pack version. These particular changes mostly involve around features being added or removed. The third number indicates the minor revision of the Pack. This evolves around bug fixes. By knowing this structure it should help understand what kind of changes have been made by knowing the version.
 
