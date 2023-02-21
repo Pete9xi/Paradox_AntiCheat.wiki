@@ -140,4 +140,4 @@ Ideally, all commands should have a clone version that works as a function if ga
 | !xraya                 | Toggles this module. Tells staff in chat when someone mines an ore and where.              | !xraya                              |
 | !chatranks             | Toggles this module.Turns off the chat ranks feature from !tag.                            | !chatranks                          |
 | !antishulker           | Toggles this module. Clears shulkers from players inventories.                             | !antishulker                        |
-| !unbanwindow           | Allows banned players to join for a time. Remove their tag `isBanned` when they join.      | !unbanwindow                        |
+| !unban           | Running this command will queue the player to be unbanned once they join, ie <!unban Pete9xi>.      | !unban                        |
