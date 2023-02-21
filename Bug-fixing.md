@@ -34,4 +34,4 @@ Here’s the best solution:
 
 # <img src="https://i.imgur.com/IwV75qm.png" border="0" width = 150>
 
-There is a new command, recently added, called `!unban`. Running this will allow a banned player to re join, it will automatically removed the isBanned tag. For example !unban Pete9xi   
+There is a new command, recently added, called `!unban`. Running this will allow a banned player to re join, it will automatically removed the isBanned tag. For example `!unban Pete9xi`   
