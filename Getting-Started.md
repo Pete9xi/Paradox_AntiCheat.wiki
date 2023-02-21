@@ -35,7 +35,7 @@ If you get an error make sure you have typed the password correctly.
 
 # Next Steps
 
-Now you are ready to fully utilise Paradox head over <a href="https://github.com/Pete9xi/Paradox_AntiCheat/wiki/Customization#-3">here</a> to check out all the commands and what they do if you have any issues please log it in the discord server located  <a href="https://discord.gg/qVd53N2xhq">here.</a>
+Now you are ready to fully utilise Paradox head over <a href="https://github.com/Pete9xi/Paradox_AntiCheat/wiki/Customization#-3">here</a> to check out all the commands and what they do, if you have any issues please log it in the discord server located  <a href="https://discord.gg/qVd53N2xhq">here.</a>
 
      
 
