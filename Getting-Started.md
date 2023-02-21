@@ -31,7 +31,15 @@ Inside you will find the config.js this is the main configuration file. Scroll d
 
 No we can run the op command so using the example above `!op MyPassword123` and Paradox should let you know that you are opped. 
 
-If you get an error make sure you have typed the password correctly.      
+If you get an error make sure you have typed the password correctly.
+
+# Next Steps
+
+Now you are ready to fully utilise Paradox head over <a href="https://github.com/Pete9xi/Paradox_AntiCheat/wiki/Customization#-3">here</a> to check out all the commands and what they do if you have any issues please log it in the discord server located  <a href="https://discord.gg/qVd53N2xhq">here.</a>
+
+     
+
+
 
 
 
