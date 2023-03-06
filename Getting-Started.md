@@ -14,6 +14,10 @@ If gametest is not enabled on your world you will need to enable the experimenta
 
 # <img src=" https://i.imgur.com/Fn0Oq4w.png" border="0" width="500">
 
+In order to use the !fly command you will need to enable cheats and also enable the education flag as bellow 
+
+# <img src=" https://i.imgur.com/8k84181.png" border="0" width="500">
+
 # Configure Op Password.
 Paradox’s op command allows the user to gain access to all features of Paradox once you are opped you can re configure modules, gather information on players and what violations paradox has detected, enable and disable notifications as well as chat ranks for staff and players and so much more. 
 This command is protected with a password, you need to edit the config.js file and set the password to something secure.
