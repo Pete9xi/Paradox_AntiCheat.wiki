@@ -12,7 +12,7 @@ To get Paradox setup and running is very straight forward, providing that gamete
 If gametest is not enabled on your world you will need to enable the experimental flags. The simplest way to do this is to create new world and click on the experiments tab. With in here you need to enable the experiments as shown below. 
 
 
-# <img src=" https://i.imgur.com/h2rXrAC.png" border="0" width="500">
+# <img src=" https://i.imgur.com/Fn0Oq4w.png" border="0" width="500">
 
 # Configure Op Password.
 Paradox’s op command allows the user to gain access to all features of Paradox once you are opped you can re configure modules, gather information on players and what violations paradox has detected, enable and disable notifications as well as chat ranks for staff and players and so much more. 
