@@ -142,3 +142,4 @@ Ideally, all commands should have a clone version that works as a function if ga
 | !antishulker           | Toggles this module. Clears shulkers from players inventories.                             | !antishulker                        |
 | !unban           | Running this command will queue the player to be unbanned once they join.      | !unban Pete9xi                        |
 | !paradoxui         | Running this command in chat and then close the chat window, this will display the GUI      | !paradoxui                        |
+| !biome         | Typing the command in chat will print the current biome and direction the player is facing.     | !biome                       |
