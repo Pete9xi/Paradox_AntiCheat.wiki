@@ -26,95 +26,86 @@ When applying the pack to your world make sure the addon is at the top of the be
 
 # <img src="https://i.imgur.com/a5pxx97.png" border="0" width="380">
 
-# Paradox AntiCheat Command Help
+  AutoClicker -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Max CPS check.
 
-## Moderation Commands
-- `/help` - Shows this help page.
-- `/ban <username> <reason>` - Ban the specified user.
-- `/autoban` - Will ban players automatically if they have a violation above 50.
-- `/unban <username>` - Allows specified players to join if banned (Doesn't include global ban).
-- `/kick <username> <reason>` - Kick the specified user.
-- `/mute <username> <reason>` - Mute the specified user.
-- `/unmute <username> <reason>` - Unmute the specified user.
-- `/notify` - Toggles cheat notifications.
-- `/credits` - Shows credits, that's it.
-- `/op <username>` - Op's player in Paradox AntiCheat features.
-- `/deop <username>` - Revokes Op player in Paradox AntiCheat features.
-- `/modules` - View all enabled or disabled modules.
-- `/prefix <prefix>` - Change the prefix for commands. Max is two characters.
-- `/prefix reset` - Reset the prefix for commands.
-- `/lockdown` - Kicks players from the server excluding Staff for maintenance.
-- `/punish <username>` - Removes all items from player's inventory and ender chest.
-- `/tpa <username>` - Teleport to a player or vice versa.
-- `/despawn <entityName>:all` - Despawns all or specified entities if they exist.
+  AutoTotem -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if a player equips a totem while moving<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Checks if a player equips a totem while using an item<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks if a player equips a totem while swinging their hand<br />
 
-## Optional Features
-- `/allowgma` - Toggles Gamemode 2 (Adventure) to be used.
-- `/allowgmc` - Toggles Gamemode 1 (Creative) to be used.
-- `/allowgms` - Toggles Gamemode 0 (Survival) to be used.
-- `/removecb` - Toggles Anti Command Blocks (Clears all when enabled).
-- `/bedrockvalidate` - Checks validation of bedrock.
-- `/overridecbe` - Forces the commandblocksenabled gamerule to be enabled or disabled at all times.
-- `/worldborder <value>` - Sets the World Border for Overworld, Nether or End.
-- `/autoclicker` - Toggles Anti Autoclicker.
-- `/jesusa` - Checks if players are walking on water and lava.
-- `/enchantedarmor` - Toggles Anti Enchanted Armor for all players.
-- `/antikillaura` - Toggles checks for attacks outside a 90-degree angle.
-- `/antikb` - Toggles Anti Knockback for all players.
-- `/badpackets1` - Checks message length for each broadcast.
-- `/spammera` - Checks if a message is sent while moving.
-- `/spammerb` - Checks if a message is sent while swinging.
-- `/spammerc` - Checks if a message is sent while using items.
-- `/antispam` - Checks for spamming in chat with 2-second cooldown.
-- `/crashera` - Prevents Horion crasher.
-- `/namespoofa` - Checks if players' names exceed character limitations.
-- `/namespoofb` - Checks if players' names have Non-ASCII characters.
-- `/reacha` - Checks if players place blocks beyond reach.
-- `/reachb` - Checks if players attack beyond reach.
-- `/noslowa` - Checks if players are speed hacking.
-- `/flya` - Checks if players are flying in survival.
-- `/illegalitemsa` - Checks if players have illegal items in inventory.
-- `/illegalitemsb` - Checks if players place illegal items.
-- `/illegalitemsc` - Checks for illegal dropped items in the world.
-- `/illegalenchant` - Checks items for illegal enchants.
-- `/illegallores` - Checks for illegal lores in items.
-- `/invalidsprinta` - Toggles checks for illegal sprint with blindness.
-- `/stackban` - Checks if players have illegal stacks over 64.
-- `/antiscaffolda` - Checks players for illegal scaffolding.
-- `/antinukera` - Checks players for nuking blocks.
-- `/xraya` - Notifies staff when and where players mine specific ores.
-- `/chatranks` - Toggles chat ranks.
-- `/antishulker` - Toggles shulkers in the world.
-- `/ops` - Toggles One Player Sleep (OPS) for all online players.
-- `/salvage` - Toggles new salvage system [Experimental].
-- `/badpackets2` - Toggles checks for invalid selected slots by player.
-- `/clearlag` - Clears items and entities with a timer.
-- `/antifalla` - Toggles checks for taking no fall damage in survival.
-- `/showrules` - Toggles showing the rules when the player loads in for the first time.
-- `/afk` - Kicks players that are AFK for a specified number of minutes.
+  BadPackets -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(1) => Checks for invalid player head rotations<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(2) => Chat message length check (Requires GameTest Framework)
 
-## Tools and Utilities
-- `/give <username> <item> <amount>` - Gives player items.
-- `/ecwipe <username>` - Clears a player's ender chest.
-- `/fly <username>` - Toggles fly mode in survival.
-- `/freeze <username>` - Freeze a player and make it so they can't move.
-- `/stats <username>` - View a specific player's anticheat logs.
-- `/fullreport` - View everyone's anticheat logs.
-- `/vanish` - Toggles vanish (Used for spying on suspects).
-- `/clearchat` - Clears chat.
-- `/invsee <username>` - Lists all the items in the username's inventory.
-- `/sethome <name>` - Saves current coordinates as home.
-- `/gohome <name>` - Teleport back to saved home coordinates.
-- `/listhome` - Shows your list of saved locations.
-- `/delhome <name>` - Deletes a saved location from the list.
-- `/hotbar <optional>` - Toggles hotbar message for all players. Optional: Message
-- `/paradoxui` - Shows GUI for the main menu.
-- `/tpr` - Will send requests to tp to players.
-- `/biome` - Sends the current biome and direction the player is facing.
-- `/version` - Will print to chat the currently installed version of Paradox.
+  Command Block Exploit -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Clears animal buckets/beehives<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Replaces beehives with air<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Kills all command block minecarts<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(D) => Kills all NPC's (to disable use /function settings/npc)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(E) => Instant despawn time for command block minecarts<br />
 
-## Debugging Utilities
-- `/listitems` - Prints every item in the game and their max stack.
+  Crasher -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if a player's position is invalid. (Requires GameTest FrameWork)<br />
 
-For more info execute the command with help.
+  Ender Pearl Glitching -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if an ender pearl is inside a climbable block.
 
+  Fly -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for creative fly while in survival.
+
+  Illegal Items -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Clears illegal items from everybody's inventories.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Clears dropped items.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks for items that are stacked over 64. And checks for nested chest items during placement.(Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(D) => Additional item clearing check. (Requires GameTest FrameWork)
+    
+  InvalidSprint -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for sprinting while having the blindness effect. (Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Checks for sprinting while using an item.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks for sprinting while sneaking.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(D) => Checks for sprinting while using an elytra.<br />
+
+  InventoryMods-><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for using an item while having a chest open.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Checks for attacking players while having a chest open.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks nested chests during placement<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Moved a bunch of items to the salvageable list, so you can actually use beehives as a normal player! This is currently the only Anticheat to do this. <br />
+
+  Jesus -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if the player is above water/lava blocks.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Motion check. (Requires GameTest FrameWork)
+
+  Killaura -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for attacking while using an item.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Checks for swinging hand while dead. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks for no swing. Instantly detects toolbox killaura.
+  
+
+  NameSpoof -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if a player's name is longer then 16 characters. (Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Invalid characters check. (Requires GameTest FrameWork)<br />
+
+  NoSlow -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for high movement speeds while using or eating an item. (Requires GameTest FrameWork)
+
+  Phase -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Detect if someone moves inside a block.
+
+  Spammer -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks if someone sends a message while moving. (Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(B) => Checks if someone sends a message while swinging their hand. (Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(C) => Checks if someone sends a message while using an item. (Requires GameTest FrameWork)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(D) => Checks if someone sends a message while having a chest opened. (Requires GameTest FrameWork)<br />
+
+  Reach -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Check if someone hits a player outside a 5 block radius. (Requires GameTest FrameWork)
+
+  Xray -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Alerts staff if a player finds a diamond or ancient debris.
+  
+  Enchanted Armor -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for players wearing enchanted armor.
+
+  Anti Knockback -><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A) => Checks for knockback resistance and prevents it. (Requires GameTest FrameWork)
